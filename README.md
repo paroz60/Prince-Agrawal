@@ -1,4 +1,4 @@
-#spam ail detection model
+# spam mail detection model
 **Contributors:**
 - Prince Agrawal
 - Manas Deshmukh
